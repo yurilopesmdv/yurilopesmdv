@@ -29,7 +29,7 @@ Oi! Eu sou o **Yuri** 👋 — gosto de transformar ideia em coisa que roda: API
 ## 🧪 Mexendo agora
 
 <!--RECENT:START-->
-- `2026-12-21` [**mfgastronomia**](https://github.com/yurilopesmdv/mfgastronomia) — Site e painel admin para buffet de churrasco, com orçamento em tempo real e envio pelo WhatsApp.
+- `2026-12-22` [**mfgastronomia**](https://github.com/yurilopesmdv/mfgastronomia) — Site e painel admin para buffet de churrasco, com orçamento em tempo real e envio pelo WhatsApp.
 - `2026-12-17` [**infralab**](https://github.com/yurilopesmdv/infralab) — Laboratório de Docker, Kubernetes e observabilidade (Loki/Alloy) com uma app React + Node.js.
 - `2026-12-15` [**rust-devtool**](https://github.com/yurilopesmdv/rust-devtool) — Aprendendo Rust na prática: guia, CLI de desenvolvimento e gerador de boilerplates web.
 <!--RECENT:END-->
